@@ -8,7 +8,7 @@ let memoryServer = null;
 async function startServer() {
   try {
     try {
-      await connectDB(env.mongodbUri, { serverSelectionTimeoutMS: 3000 });
+      await connectDB(env.mongodbUri, { serverSelectionTimeoutMS: 10000 });
       console.log('MongoDB connected successfully.');
     } catch (primaryErr) {
       if (env.nodeEnv !== 'development') {
