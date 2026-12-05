@@ -49,6 +49,15 @@ app.use(sanitizeRequest);
 
 app.use('/uploads', express.static(path.resolve(__dirname, 'uploads')));
 
+app.get('/', (req, res) => {
+  res.json({
+    success: true,
+    service: 'SAS Techs API',
+    status: 'running',
+    health: '/api/health',
+  });
+});
+
 app.get('/api/health', (req, res) => {
   res.json({
     success: true,

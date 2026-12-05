@@ -64,10 +64,10 @@ describe('SAS Techs MERN Backend API Integration Tests', () => {
     assert.ok(res.body.faqs.length >= 6);
   });
 
-  it('GET /api/auth/google/status returns configured=false when Google OAuth env is unset', async () => {
+  it('GET /api/auth/google/status matches server Google OAuth config', async () => {
     const res = await request(app).get('/api/auth/google/status');
     assert.equal(res.status, 200);
-    assert.equal(res.body.configured, false);
+    assert.equal(res.body.configured, Boolean(process.env.GOOGLE_CLIENT_ID));
   });
 
   it('POST /api/leads validates payload, creates lead with unique leadId, and rejects immediate duplicate', async () => {
