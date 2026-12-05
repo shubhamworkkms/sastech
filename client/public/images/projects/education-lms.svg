@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAF4FC"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#08A9D5"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="680" cy="90" r="120" fill="#08A9D5" opacity="0.12"/>
+  <circle cx="120" cy="430" r="140" fill="#203B60" opacity="0.06"/>
+  <rect x="70" y="55" width="660" height="390" rx="22" fill="#FFFFFF" stroke="#D7E8F7" stroke-width="2"/>
+  <rect x="70" y="55" width="660" height="46" rx="22" fill="#F5F8FC"/>
+  <circle cx="104" cy="78" r="6" fill="#FF6B6B"/>
+  <circle cx="124" cy="78" r="6" fill="#FFB800"/>
+  <circle cx="144" cy="78" r="6" fill="#22C55E"/>
+  <rect x="210" y="68" width="380" height="20" rx="10" fill="#EAF4FC"/>
+  <rect x="105" y="130" width="340" height="24" rx="8" fill="#203B60"/>
+  <rect x="105" y="168" width="260" height="14" rx="7" fill="#94A3B8" opacity="0.5"/>
+  <rect x="105" y="192" width="220" height="14" rx="7" fill="#94A3B8" opacity="0.35"/>
+  <rect x="105" y="230" width="150" height="42" rx="10" fill="url(#bar)"/>
+  <rect x="475" y="128" width="220" height="150" rx="16" fill="#EAF4FC" stroke="#BCE3F5"/>
+  <rect x="495" y="150" width="180" height="70" rx="10" fill="#FFFFFF"/>
+  <polyline points="510,205 545,178 580,192 615,160 655,172" fill="none" stroke="#08A9D5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="495" y="234" width="82" height="26" rx="6" fill="#08A9D5" opacity="0.2"/>
+  <rect x="590" y="234" width="85" height="26" rx="6" fill="#203B60" opacity="0.15"/>
+  <rect x="105" y="305" width="185" height="110" rx="14" fill="#F5F8FC" stroke="#E2EEF8"/>
+  <rect x="308" y="305" width="185" height="110" rx="14" fill="#F5F8FC" stroke="#E2EEF8"/>
+  <rect x="511" y="305" width="184" height="110" rx="14" fill="#F5F8FC" stroke="#E2EEF8"/>
+  <circle cx="135" cy="335" r="14" fill="#08A9D5" opacity="0.2"/>
+  <circle cx="338" cy="335" r="14" fill="#FFB800" opacity="0.3"/>
+  <circle cx="541" cy="335" r="14" fill="#203B60" opacity="0.2"/>
+  <text x="105" y="472" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#203B60">EduPulse LMS - Learning & Admissions System</text>
+</svg>
