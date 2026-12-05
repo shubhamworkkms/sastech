@@ -25,15 +25,22 @@ app.use(
   })
 );
 
-const allowedOrigins = env.clientUrl
-  .split(',')
-  .map((o) => o.trim())
-  .filter(Boolean);
+const allowedOrigins = Array.from(
+  new Set([
+    ...env.clientUrl
+      .split(',')
+      .map((o) => o.trim().replace(/\/+$/, ''))
+      .filter(Boolean),
+    'https://sastechs.in',
+    'https://www.sastechs.in',
+  ])
+);
 
 app.use(
   cors({
     origin: (origin, callback) => {
-      if (!origin || allowedOrigins.includes(origin) || env.nodeEnv === 'test') {
+      const normalized = origin ? origin.replace(/\/+$/, '') : '';
+      if (!origin || allowedOrigins.includes(normalized) || env.nodeEnv === 'test') {
         return callback(null, true);
       }
       return callback(new Error('Not allowed by CORS'));
